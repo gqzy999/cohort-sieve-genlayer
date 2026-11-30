@@ -1,0 +1,213 @@
+{
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "sourceSha256": "764bbf378265f9df9393504a6188614d1c226b791ed3141f7e188cb22d39568d",
+  "owner": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+  "delegate": "0x16d9f6768376afb84f4691619e8c05849f8e78f1",
+  "steps": {
+    "deployment": {
+      "method": "deploy",
+      "args": [],
+      "sender": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x635c184f4620ba4c6776430a1d8e2d1d455ba97b1fec830c9e2cec172ef3283b",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "address": "0x3197220e0d05dea0643d67511Afac0d29632ab81",
+        "sourceVerified": true
+      },
+      "verified": true
+    },
+    "published-plan": {
+      "method": "plan_report",
+      "args": [
+        "published-plan",
+        "[[\"north\",\"small\",\"web\",2],[\"north\",\"small\",\"desk\",3],[\"south\",\"small\",\"web\",2],[\"south\",\"small\",\"desk\",3]]",
+        "Every output bucket must have at least 5 observations. Keep region. Band and channel are optional."
+      ],
+      "sender": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x73ae0f1c660ef4d9bee5c55cd56cadb35e59f533be94dd9ec9add7d016c91548",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "dimensions": [
+          "region",
+          "band"
+        ],
+        "groups": [
+          [
+            [
+              "north",
+              "small"
+            ],
+            5
+          ],
+          [
+            [
+              "south",
+              "small"
+            ],
+            5
+          ]
+        ],
+        "input_buckets": 4,
+        "input_total": 10,
+        "planner": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+        "policy": "Every output bucket must have at least 5 observations. Keep region. Band and channel are optional.",
+        "rule": {
+          "keep": [
+            "region"
+          ],
+          "minimum": 5
+        },
+        "state": "PLANNED"
+      },
+      "verified": true
+    },
+    "duplicate-plan": {
+      "method": "plan_report",
+      "args": [
+        "published-plan",
+        "[[\"north\",\"small\",\"web\",2],[\"north\",\"small\",\"desk\",3],[\"south\",\"small\",\"web\",2],[\"south\",\"small\",\"desk\",3]]",
+        "Every output bucket must have at least 6 observations. Keep region. Band and channel are optional."
+      ],
+      "sender": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x943bb5e65d3b36627e28ddd44de5ab797af58a3be3f3c24c95741c408591fc33",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "ERROR",
+      "error": "{\"raw\":\"AVJFUE9SVF9BTFJFQURZX1BMQU5ORUQ=\",\"status\":\"rollback\",\"payload\":\"REPORT_ALREADY_PLANNED\"}",
+      "readback": {
+        "dimensions": [
+          "region",
+          "band"
+        ],
+        "groups": [
+          [
+            [
+              "north",
+              "small"
+            ],
+            5
+          ],
+          [
+            [
+              "south",
+              "small"
+            ],
+            5
+          ]
+        ],
+        "input_buckets": 4,
+        "input_total": 10,
+        "planner": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+        "policy": "Every output bucket must have at least 5 observations. Keep region. Band and channel are optional.",
+        "rule": {
+          "keep": [
+            "region"
+          ],
+          "minimum": 5
+        },
+        "state": "PLANNED"
+      },
+      "verified": true,
+      "expectedError": "REPORT_ALREADY_PLANNED"
+    },
+    "withheld-plan": {
+      "method": "plan_report",
+      "args": [
+        "withheld-plan",
+        "[[\"north\",\"small\",\"web\",2],[\"north\",\"small\",\"desk\",3],[\"south\",\"small\",\"web\",2],[\"south\",\"small\",\"desk\",3]]",
+        "Every output bucket must have at least 6 observations. Keep region. Band and channel are optional."
+      ],
+      "sender": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+      "feeDeposit": "100000000000010352",
+      "hash": "0x4eda6193d1cd9015f3c1854a3ebbda4b0fbd3c4874eaa0f87bd0b1ee0ee8d96d",
+      "status": "FINALIZED",
+      "consensus": "MAJORITY_AGREE",
+      "execution": "SUCCESS",
+      "readback": {
+        "input_buckets": 4,
+        "input_total": 10,
+        "planner": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+        "policy": "Every output bucket must have at least 6 observations. Keep region. Band and channel are optional.",
+        "reason": "NO_FEASIBLE_GROUPING",
+        "rule": {
+          "keep": [
+            "region"
+          ],
+          "minimum": 6
+        },
+        "state": "WITHHELD"
+      },
+      "verified": true
+    }
+  },
+  "faucet": {
+    "0x44abf6586092438d3065639f6531e2e40eb57b06": "0x835402f849e02e2020871895157555ef3007949fe9d61ce56ad488205a05e321"
+  },
+  "address": "0x3197220e0d05dea0643d67511Afac0d29632ab81",
+  "sourceFile": "contracts/cohort_sieve.py",
+  "finalReadbacks": [
+    {
+      "method": "get_report",
+      "key": "0x44abf6586092438d3065639f6531e2e40eb57b06/published-plan",
+      "snapshot": {
+        "dimensions": [
+          "region",
+          "band"
+        ],
+        "groups": [
+          [
+            [
+              "north",
+              "small"
+            ],
+            5
+          ],
+          [
+            [
+              "south",
+              "small"
+            ],
+            5
+          ]
+        ],
+        "input_buckets": 4,
+        "input_total": 10,
+        "planner": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+        "policy": "Every output bucket must have at least 5 observations. Keep region. Band and channel are optional.",
+        "rule": {
+          "keep": [
+            "region"
+          ],
+          "minimum": 5
+        },
+        "state": "PLANNED"
+      }
+    },
+    {
+      "method": "get_report",
+      "key": "0x44abf6586092438d3065639f6531e2e40eb57b06/withheld-plan",
+      "snapshot": {
+        "input_buckets": 4,
+        "input_total": 10,
+        "planner": "0x44abf6586092438d3065639f6531e2e40eb57b06",
+        "policy": "Every output bucket must have at least 6 observations. Keep region. Band and channel are optional.",
+        "reason": "NO_FEASIBLE_GROUPING",
+        "rule": {
+          "keep": [
+            "region"
+          ],
+          "minimum": 6
+        },
+        "state": "WITHHELD"
+      }
+    }
+  ]
+}
